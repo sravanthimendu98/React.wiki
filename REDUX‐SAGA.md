@@ -21,6 +21,8 @@ Redux Saga uses the ES6 generator function for asynchronous calls. These generat
 
 **takeEvery**: This is a Redux Saga helper function that watches for dispatched actions and runs the provided saga each time the action is dispatched.
 
+ **StrictEffect**:  is a type in Redux-Saga that enforces stricter typing on the effects yielded by sagas, promoting type safety and reducing potential runtime errors.
+
 
  Redux reducers must be pure functions (they should only derive the new state from the previous state and the action, without causing side effects), handling side effects directly in reducers is not recommended. Instead, side effects are managed in middleware. Redux Saga is one such middleware designed to handle complex side effects efficiently.
 
