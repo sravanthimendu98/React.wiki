@@ -46,3 +46,20 @@ Redux Saga uses the ES6 generator function for asynchronous calls. These generat
 * 3. Dependency injection
 * 4. consistency
 
+**Control Flow and Concurrency**
+
+**Redux Thunk:** Control flow is managed manually within the thunk function. Concurrency handling, such as debouncing, throttling, or cancellation, requires additional manual implementation.
+**Redux-Saga:** Control flow is more sophisticated and built into the library. Sagas can easily manage complex patterns like race conditions, sequencing, and parallel execution using effects like takeEvery, takeLatest, race, and all.
+
+**Declarative vs. Imperative**
+
+Redux Thunk: Thunks use an imperative style, directly executing logic inside action creators. This can make the code harder to read and maintain as complexity grows.
+Redux-Saga: Sagas use a declarative style, yielding effects that describe what should happen. The middleware takes care of executing these effects, resulting in cleaner and more maintainable code.
+
+**Error Handling**
+Redux Thunk: Error handling is done within the async function, typically using try/catch blocks.
+Redux-Saga: Error handling is also done within generator functions using try/catch blocks, but sagas provide more powerful tools for managing errors across complex asynchronous workflows.
+
+**Testing**
+Redux Thunk: Testing requires mocking dispatch and state. It can be less straightforward as the function directly performs async operations.
+Redux-Saga: Testing is simpler and more robust due to the declarative nature of effects. You can easily mock the yielded effects and assert the expected behavior without executing the side effects.
