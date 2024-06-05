@@ -38,3 +38,11 @@ Redux Saga uses the ES6 generator function for asynchronous calls. These generat
 * **put** dispatches actions to the Redux store.
 
 * **takeEvery** listens for specified actions and triggers corresponding saga functions.
+
+
+1. Why call() instead of axios/fetch?
+* 1.  handling errors
+* 2. control flow
+* 3. Dependency injection
+* 4. consistency
+
