@@ -49,6 +49,7 @@ Redux Saga uses the ES6 generator function for asynchronous calls. These generat
 * **Control Flow and Concurrency**
 
 **Redux Thunk:** Control flow is managed manually within the thunk function. Concurrency handling, such as debouncing, throttling, or cancellation, requires additional manual implementation.
+
 **Redux-Saga:** Control flow is more sophisticated and built into the library. Sagas can easily manage complex patterns like race conditions, sequencing, and parallel execution using effects like takeEvery, takeLatest, race, and all.
 
 * **Declarative vs. Imperative**
