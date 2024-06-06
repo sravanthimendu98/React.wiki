@@ -18,11 +18,11 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
 
 **preparation**:
 
-* check for latest release notes.
-* backup the current version application
+* check for latest release notes v18.
+* backup the current version v17 application
 * check system compatibility issues
 
 **Testing**
 * setup a testing env
-* install latest version and add a copy of our version
+* install latest version v18 and add a copy of our version v17
 * conduct function and performance testing.
